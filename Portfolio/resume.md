@@ -1,4 +1,37 @@
-# Devu — Developer Portfolio
+# DEVU LAKSHMI
+**BTech Student | Aspiring Software Developer**
+
+Email: [devu00838@gmail.com]  
+University: [KR Managalam U niversity]  
+GitHub: https://github.com/Devu838  
+LinkedIn: [Your LinkedIn profile URL]
+
+## PROFILE
+First-year BTech student interested in software development, web technologies, and problem-solving. Building practical skills through academic projects and independent learning.
+
+## EDUCATION
+**BTech — [DATA SCIENCE]**  
+K.R. Mangalam University, Gurugram, Haryana  
+Expected Graduation: [2030]
+
+## TECHNICAL SKILLS
+- **Programming:** Python, JavaScript basics
+- **Web Development:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code, Linux/Ubuntu
+- **Other:** SQL basics, shell scripting, REST API fundamentals
+
+## PROJECTS
+
+**DeveloperPortfolio — Capstone Project**  
+GitHub: https://github.com/Devu838/DeveloperPortfolio
+
+- Documented Linux system information and command outputs.
+- Developed shell scripts for system reporting and automated backups.
+- Used APIs, `curl`, and `jq` to retrieve and inspect JSON data.
+- Created a semester-wise learning roadmap.
+
+## CAREER GOAL
+Continue developing programming skills, build useful projects, and gain practical software development experience.# Devu — Developer Portfolio
 
 ## About Me
 I am a first-year BTech student learning programming,
