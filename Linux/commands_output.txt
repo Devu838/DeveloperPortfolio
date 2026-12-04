@@ -1,0 +1,51 @@
+total 56
+drwxr-x--- 8 devu devu 4096 Dec  4 15:19 .
+drwxr-xr-x 3 root root 4096 Nov 24 15:34 ..
+-rw------- 1 devu devu 3265 Nov 24 17:32 .bash_history
+-rw-r--r-- 1 devu devu  220 Nov 24 15:34 .bash_logout
+-rw-r--r-- 1 devu devu 3771 Nov 24 15:34 .bashrc
+drwxr-x--- 4 devu devu 4096 Nov 24 15:36 .cache
+drwxr-x--- 4 devu devu 4096 Nov 24 16:48 .config
+-rw-r--r-- 1 devu devu   47 Dec  4 15:18 .gitconfig
+drwxr-xr-x 2 devu devu 4096 Nov 24 15:36 .landscape
+-rw------- 1 devu devu   20 Dec  4 15:19 .lesshst
+drwx------ 3 devu devu 4096 Nov 24 15:45 .local
+-rw-r--r-- 1 devu devu    0 Dec  4 14:51 .motd_shown
+-rw-r--r-- 1 devu devu  807 Nov 24 15:34 .profile
+drwxr-xr-x 8 devu devu 4096 Dec  4 15:09 DeveloperPortfolio
+drwxr-xr-x 3 devu devu 4096 Nov 24 15:38 cse103_lab
+-r--r--r-- 1 devu devu    0 Nov 24 17:10 perm_test.sh
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24364 15488 ?        Ss   14:50   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  14:50   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   14:50   0:00 init-watcher
+root           8  0.0  0.0   3820  2292 hvc0     Sl+  14:50   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.2  50644 19500 ?        S<s  14:50   0:00 /usr/lib/systemd/systemd-journald
+systemd+      86  0.0  0.1  22416 14432 ?        Ss   14:50   0:00 /usr/lib/systemd/systemd-resolved
+root          96  0.0  0.1  34756 11948 ?        Ss   14:50   0:00 /usr/lib/systemd/systemd-udevd
+root         134  0.0  0.0   2888  1952 ?        Ss   14:50   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         138  0.0  0.0   4472  3088 ?        Ss   14:50   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         125G  113G   12G  91% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   48K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  520K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             125G  113G   12G  91% /mnt/c
+D:\             351G  107M  351G   1% /mnt/d
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           775M   12K  775M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       499Mi       6.9Gi       4.1Mi       307Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
