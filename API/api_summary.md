@@ -1,4 +1,16 @@
-# GitHub and REST API Summary
+# ## 7. Using jq to Extract GitHub Profile Data
+
+The jq tool helps extract and process data from JSON files.
+
+Example filter:
+
+`{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}`
+
+- `name:.name` extracts the user's name.
+- `repos:.public_repos` extracts the number of public repositories.
+- `followers:.followers` extracts the follower count.
+- `joined:.created_at` extracts the account creation date.
+- Curly braces create a new JSON object containing the selected fields.GitHub and REST API Summary
 
 ## 1. What is an API?
 
