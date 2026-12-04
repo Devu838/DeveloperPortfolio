@@ -13,4 +13,8 @@ Welcome to my DeveloperPortfolio capstone project. This repository documents my 
 ## Profiles
 
 - GitHub: https://github.com/Devu838
+## Professional Profile
 
+- LinkedIn: https://www.linkedin.com/in/devu-lakshmi-283390454/
+- GitHub: https://github.com/Devu838
+- Portfolio: https://devu838.github.io/DeveloperPortfolio/
